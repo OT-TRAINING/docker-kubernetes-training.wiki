@@ -28,6 +28,6 @@ the `docker kill` command kills the main process inside the container with the S
 `docker Pause` command suspends all processes in the specified containers but the it does not leave the network of the host. Hence the IP of the container would be still retained when the container is unpaused again.
 While with the `docker kill` command since the main process is killed, hence when you re-launch a container from the same image a new IP would be assigned and you might not be able to get the same IP as before.
 
-
+<p> <img src="https://raw.githubusercontent.com/covidboy/code/main/example.png" width="300" height="150"> </p>
 
 
