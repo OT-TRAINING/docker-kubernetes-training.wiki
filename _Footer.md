@@ -18,9 +18,16 @@ When you work with containers, there are different states that you will come acr
 4. Stopped: The process inside the container have been stopped 
 5. Deleted: The container is in a dead state
 
+## Docker Kill
+
+the `docker kill` command kills the main process inside the container with the SIGKILL signal.
+
+
 ## Docker Pause vs Kill
 
 `docker Pause` command suspends all processes in the specified containers but the it does not leave the network of the host. Hence the IP of the container would be still retained when the container is unpaused again.
-While with the `docker kill` command the main process inside the container is killed with the SIGKILL signal. hence when you re-launch a container from the same image a new IP would be assigned and you might not be able to retain the same IP as before.
+While with the `docker kill` command since the main process is killed, hence when you re-launch a container from the same image a new IP would be assigned and you might not be able to get the same IP as before.
+
+
 
 
